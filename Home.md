@@ -1,4 +1,4 @@
-Welcome to the laravel-gameq wiki!To install:
+To install:
 Run:
 ```bash
 composer require ichbin/gameq
