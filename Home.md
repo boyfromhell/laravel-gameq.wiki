@@ -7,10 +7,15 @@ To use:
 
 ```php
 $type = 'cs16';
+
 $ip = '109.163.232.185';
+
 $port = '27015';
+
 $server = GameQ::info($type, $ip, $port);
+
 return $server;
+
 ```
 Return result:
 ```json
